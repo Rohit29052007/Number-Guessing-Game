@@ -7,7 +7,7 @@ def guess():
     print("1.Guess and Enter the Number")
     print("2.If not, Try once more ")
 
-    a=r.randint()
+    a=r.randint(1,100)
 
     try:
         z=0
@@ -18,14 +18,14 @@ def guess():
         if b<1 or b>100:
             print("Enter between the specified range!!!")    
 
-            if b==a:
-                print("Yes, you guessed it right!")
+        if b==a:
+            print("Yes, you guessed it right!")
 
-            elif a>b:
-                print("Guess a little lower!")
+        elif a>b:
+            print("Guess a little lower!")
 
-            elif a<b:
-                print("Guess a little higher")
+        elif a<b:
+            print("Guess a little higher")
             
             
     except IOError:
@@ -35,9 +35,9 @@ def guess():
 def main_():
     while True:
         guess()
-        ch=input("Would you like to try again?(Yes/No):")
+        ch=input("Would you like to try again?(Yes/No):").strip().lower()
 
-        if ch not in ["Yes","yes","YES"] or ["NO","No","no"]:
+        if ch not in ["yes","y"]:
             print("Thank You for Playing")
             break
 main_()
