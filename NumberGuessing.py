@@ -12,9 +12,7 @@ def guess():
     try:
         z=0
         b=int(input("Guess the Number(1-100):"))
-        if not b.isdigit():
-            print("Enter a Number!!!")
-
+       
         if b<1 or b>100:
             print("Enter between the specified range!!!")    
 
